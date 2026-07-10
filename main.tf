@@ -76,7 +76,7 @@ resource "aws_instance" "ansible_controller" {
     inline = ["chmod 400 /home/ubuntu/${var.key_name}.pem"]
   }
 
-  # ✅ Create ansible.cfg automatically
+  #  Create ansible.cfg automatically
   provisioner "remote-exec" {
     inline = [
       "echo '[defaults]' > /home/ubuntu/.ansible.cfg",
