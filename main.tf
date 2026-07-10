@@ -2,7 +2,7 @@
 resource "aws_security_group" "ansible_sg" {
   name        = "ansible-sg"
   description = "Allow SSH and all outbound"
-  vpc_id      = "vpc-07b28c38eeccdd8c1" # replace with your VPC ID
+  vpc_id      = "vpc-xxxxxxxx" # replace with your VPC ID
 
   ingress {
     description = "SSH from anywhere"
